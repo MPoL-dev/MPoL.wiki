@@ -8,7 +8,8 @@ To release a new version of MPoL, follow these steps in order:
 4) Update the version history in `changelog.md`
 <br/><br/>
 5) Update the contributors in `CONTRIBUTORS.md`
-6) Update the citation and copyright year in `README.md`
+6) Update the copyright year and citation in `README.md`
+    * In the citation, update all fields except 'Zenodo', 'doi', and 'url' (the current DOI will cite all versions and the URL will direct to the most recent version)
 <br/><br/>
 7) Merge your PR into `main` 
 <br/><br/>
