@@ -12,6 +12,7 @@ To release a new version of MPoL, follow these steps in order:
     * In the citation, update all fields except 'Zenodo', 'doi', and 'url' (the current DOI will cite all versions and the URL will direct to the most recent version)
 <br/><br/>
 7) Merge your PR into `main` 
+    * Ensure all tests triggered by the merge pass
 <br/><br/>
 8) Publish a pre-release 
     * Ensure the `pre-release.yml` workflow passes 
