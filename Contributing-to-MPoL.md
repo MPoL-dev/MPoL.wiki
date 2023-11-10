@@ -1,0 +1,1 @@
+For an in-depth guide on contributing to MPoL, see the [Developer Documentation](https://mpol-dev.github.io/MPoL/developer-documentation.html) in the docs!
